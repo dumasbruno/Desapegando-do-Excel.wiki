@@ -14,7 +14,7 @@ Olá pessoal!
 ## Dados históricos - Instituto Nacional de Meteorologia (INMET)
 
 - O site do INMET permite o download dos dados históricos de suas estações automáticas de 2000 até o ano presente (https://portal.inmet.gov.br/dadoshistoricos). 
-O link das pastas zipadas com os dados de cada ano é do tipo "dadoshistoricos/'ano'.zip", assim, o primeiro passo neste código é importar os módulos _os_ e _zipfile_ para **criar um diretório e baixar estes arquivos* e *extrair os arquivos zipados**
+O link das pastas zipadas com os dados de cada ano é do tipo "dadoshistoricos/'ano'.zip", assim, o primeiro passo neste código é importar os módulos _**os**_ e _**zipfile**_ para **criar um diretório e baixar estes arquivos* e *extrair os arquivos zipados**
 
       import os                     
       import zipfile                
@@ -22,7 +22,7 @@ O link das pastas zipadas com os dados de cada ano é do tipo "dadoshistoricos/'
       os.mkdir('dados_brutos')
       os.chdir('dados_brutos')
 
-- Para melhorar o código, usei alguns loops e f-strings:
+- Para melhorar o código, usei alguns _**loops**_ e _**f-strings**_:
 
       periodo = []
       for ano in range (2000, 2023):
