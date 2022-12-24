@@ -84,7 +84,7 @@ O link das pastas zipadas com os dados de cada ano é do tipo "dadoshistoricos/'
 
 - Outra opção selecionada é a _**index_col**_, mas depois falamos dela.
 
-- Para finalizar esse tutorial, descartei algumas colunas com o método_**.drop**_ e renomeei algumas colunas com o método _**.columns**_. Isso também ficará para a próxima, onde falarei mais da visualização destes dados.
+- Para finalizar esse tutorial, descartei algumas colunas com o método _**.drop**_ e renomeei algumas colunas com o método _**.columns**_. Isso também ficará para a próxima, onde falarei mais da visualização destes dados.
 
       ds = ds.drop(['PRESSÃO ATMOSFERICA MAX.NA HORA ANT. (AUT) (mB)', 'PRESSÃO ATMOSFERICA MIN. NA HORA ANT. (AUT) (mB)',
                 'TEMPERATURA ORVALHO MAX. NA HORA ANT. (AUT) (°C)', 'TEMPERATURA ORVALHO MIN. NA HORA ANT. (AUT) (°C)', 
